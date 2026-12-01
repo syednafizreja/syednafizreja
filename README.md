@@ -29,11 +29,15 @@ I started by cycling and breaking real superelastic NiTi components at Denco Man
 
 ## Still open
 
+![Three limits still open: a return map, the dent, and the frame](assets/open.svg)
+
 - A return map with temperature, a third dimension, and a fatigue count that survives more than one earthquake.
 - A shell analysis that keeps the dent. The mode-1 imperfection already cuts the thickness gain from 25.74% to 15.03%, and the comparison is still elastic.
 - A lighter frame that does not hand the carbon saving back. The median whole-building drop is 5.7% on 32 of 33 frames. The NiTi devices cost 620.9 kgCO2e.
 
 ## Toolbox
+
+![Toolbox: OpenSeesPy, CalculiX, Gmsh, force density, Python, NumPy, SciPy, PyTorch, pytest, Three.js, LaTeX](assets/tools.svg)
 
 OpenSeesPy · CalculiX · Gmsh · force density
 

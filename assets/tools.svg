@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" role="img" aria-labelledby="tt td">
+  <title id="tt">Toolbox</title>
+  <desc id="td">OpenSeesPy, CalculiX, Gmsh, force density, Python, NumPy, SciPy, PyTorch, pytest, Three.js, and LaTeX.</desc>
+  <defs>
+    <clipPath id="rail"><rect width="1200" height="84" rx="18"/></clipPath>
+    <linearGradient id="pass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9fd8dc" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#d8f7f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9fd8dc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .label { fill: #f4f1ea; font-family: "Segoe UI Mono", ui-monospace, Consolas, monospace; font-size: 12px; text-anchor: middle; }
+    .sheen { opacity: 0.85; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      .glint, .ridge, .node, .phase, .live, .trace, .trace2, .pip, .cell, .grow-up, .grow-down, .scan, .sheen, .orbit {
+        animation: none;
+      }
+      .phase { opacity: 1; }
+      .mover { display: none; }
+      
+    }
+  </style>
+  <g clip-path="url(#rail)">
+    <rect width="1200" height="84" fill="#07090f"/>
+    <g class="chip"><rect x="28.0" y="28" width="93.5" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="74.8" y="48">OpenSeesPy</text></g><g class="chip"><rect x="129.5" y="28" width="79.2" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="169.1" y="48">CalculiX</text></g><g class="chip"><rect x="216.7" y="28" width="50.6" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="242.0" y="48">Gmsh</text></g><g class="chip"><rect x="275.3" y="28" width="115.0" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="332.8" y="48">force density</text></g><g class="chip"><rect x="398.2" y="28" width="64.9" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="430.7" y="48">Python</text></g><g class="chip"><rect x="471.1" y="28" width="57.8" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="500.0" y="48">NumPy</text></g><g class="chip"><rect x="536.9" y="28" width="57.8" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="565.8" y="48">SciPy</text></g><g class="chip"><rect x="602.6" y="28" width="72.1" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="638.7" y="48">PyTorch</text></g><g class="chip"><rect x="682.7" y="28" width="64.9" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="715.2" y="48">pytest</text></g><g class="chip"><rect x="755.6" y="28" width="79.2" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="795.2" y="48">Three.js</text></g><g class="chip"><rect x="842.8" y="28" width="57.8" height="30" rx="15" fill="#101820" stroke="#243246"/><text class="label" x="871.7" y="48">LaTeX</text></g>
+    <rect class="sheen mover" y="28" width="70" height="30" fill="url(#pass)">
+      <animate attributeName="x" values="-80;1220" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="83" rx="18" fill="none" stroke="#243246"/>
+</svg>
