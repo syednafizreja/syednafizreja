@@ -14,7 +14,7 @@
 
 ## About
 
-I started by cycling and breaking real superelastic NiTi components at Denco Manufacturing, after a BEng in Civil Engineering at Southwest Petroleum University. The solvers came after that: a place to test where a clean structural idea meets an earthquake, a buckling imperfection, or a carbon count. The question under the repositories is simple. Does the efficient idea still hold once the inconvenient physics is allowed back in?
+I started at Denco Manufacturing, cycling and breaking superelastic NiTi components. The BEng in Civil Engineering is from Southwest Petroleum University. The solvers came after that. A tidy frame or shell often looked worse once the earthquake load was on it, or once the carbon was counted.
 
 ![Four studies: alloy, surface, frame, and form](assets/work.svg)
 
@@ -23,7 +23,7 @@ I started by cycling and breaking real superelastic NiTi components at Denco Man
     <td width="25%" valign="top"><a href="https://github.com/syednafizreja/diagrid-seismic-opt"><strong>01 Alloy</strong></a><br>Recentring is not free. Residual drift falls, peak drift and carbon rise.<br><a href="https://doi.org/10.5281/zenodo.24559613">Preprint</a></td>
     <td width="25%" valign="top"><a href="https://github.com/syednafizreja/stress-line-ribs-shell-buckling"><strong>02 Surface</strong></a><br>Stress-line ribs look right, then lose 31.10% at equal volume.<br><a href="https://doi.org/10.5281/zenodo.24560903">Preprint</a></td>
     <td width="25%" valign="top"><a href="https://github.com/syednafizreja/ShellBench"><strong>03 Frame</strong></a><br>5,184 shell floors. The frame keeps most of the carbon.<br><a href="https://doi.org/10.5281/zenodo.24194144">Dataset</a></td>
-    <td width="25%" valign="top"><a href="https://github.com/syednafizreja/ShellForm"><strong>04 Form</strong></a><br>79 of 84 seismic pairs stay within 5%. Shape is not the governor.<br><a href="https://github.com/syednafizreja/ShellLab">ShellLab</a> · <a href="https://syednafizreja.github.io/ShellLab/">Live</a></td>
+    <td width="25%" valign="top"><a href="https://github.com/syednafizreja/ShellForm"><strong>04 Form</strong></a><br>79 of 84 seismic pairs stay within 5%. The seismic strategy barely changes the carbon.<br><a href="https://github.com/syednafizreja/ShellLab">ShellLab</a> · <a href="https://syednafizreja.github.io/ShellLab/">Live</a></td>
   </tr>
 </table>
 
